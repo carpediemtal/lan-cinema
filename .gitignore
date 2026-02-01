@@ -1,0 +1,22 @@
+# Rust
+scanner/target/
+
+# Node / Vue
+web/node_modules/
+web/dist/
+node_modules/
+dist/
+
+# Generated files
+movies.json
+scanner/movies.json
+web/public/movies.json
+
+# IDEs
+**/.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
